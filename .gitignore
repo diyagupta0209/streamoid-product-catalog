@@ -1,0 +1,19 @@
+Maven
+
+target/
+pom.xml.tag
+*.log
+*.class
+
+IDE files (IntelliJ, Eclipse, VS Code, etc.)
+
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+
+Spring Boot
+
+/product_catalog.db # The SQLite database file
+/product_catalog.db-journal # SQLite journal file
